@@ -1,5 +1,9 @@
 # Changelog
 
+## [1.2.0] - 2026-12-31
+Liaison avec le fork kali-nethunter-kernels.
+
+
 ## [1.1.0] - 2026-12-30
 Images et version.txt intégrés au README et à la documentation.
 

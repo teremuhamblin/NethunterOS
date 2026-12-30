@@ -1,6 +1,6 @@
 ![NethunterOS](assets/banner.svg)
 
-# 🐉 NethunterOS v1.1.0
+# 🐉 NethunterOS v1.2.0
 
 ![Logo Kali NetHunter](images/nethunter-git-logo.png)
 
@@ -30,3 +30,8 @@ Kali NetHunter est une plateforme Android de test de pénétration, ciblant nota
 ![Installation Rootless](images/010-NH-Rootless-Installation_Start.jpg)
 
 ![Interface KeX](images/020-NH-Rootless-KeX.jpg)
+
+
+## 🐉 Noyaux NetHunter
+
+Fork GitLab : https://gitlab.com/the-maddog/kali-nethunter-kernels · Officiel : https://gitlab.com/kalilinux/nethunter/build-scripts/kali-nethunter-kernels
