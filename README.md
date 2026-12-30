@@ -1,6 +1,8 @@
 ![NethunterOS](assets/banner.svg)
 
-# 🐉 NethunterOS v1.0.0
+# 🐉 NethunterOS v1.1.0
+
+![Logo Kali NetHunter](images/nethunter-git-logo.png)
 
 > Plateforme mobile de test de sécurité basée sur Kali NetHunter, documentée en français.
 
@@ -21,3 +23,10 @@ Kali NetHunter est une plateforme Android de test de pénétration, ciblant nota
 - **Documentation officielle** : https://www.kali.org/docs/nethunter/
 
 > Usage légal uniquement, sur vos propres appareils et réseaux ou avec autorisation écrite.
+
+
+## 🖼️ Captures
+
+![Installation Rootless](images/010-NH-Rootless-Installation_Start.jpg)
+
+![Interface KeX](images/020-NH-Rootless-KeX.jpg)
