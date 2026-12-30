@@ -1,0 +1,10 @@
+name: CI
+on: [push, pull_request]
+permissions: {contents: read}
+jobs:
+  ci:
+    name: Vérification des fichiers
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: test -f README.md && test -f index.html && echo OK
