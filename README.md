@@ -42,3 +42,10 @@ Fork GitLab : https://gitlab.com/the-maddog/kali-nethunter-kernels · Officiel :
 - Officiel GitLab : https://gitlab.com/kalilinux/nethunter/build-scripts/kali-nethunter-project
 - Documentation : https://www.kali.org/docs/nethunter/
 - Noyaux officiels : https://gitlab.com/kalilinux/nethunter/build-scripts/kali-nethunter-kernels
+
+## 🧪 Isolation du laboratoire
+
+- Réserver un SSID et un VLAN de laboratoire sans route vers le réseau domestique ni vers Internet, sauf fenêtre de mise à jour explicitement ouverte puis refermée.
+- N'inscrire dans le périmètre de test que des appareils que l'on possède ou pour lesquels on dispose d'une autorisation écrite, avec leurs adresses MAC relevées à l'avance.
+- Vérifier avant chaque session, depuis l'appareil de test, qu'aucune ressource hors périmètre n'est joignable.
+- Conserver les journaux de session hors de l'appareil et les purger selon une durée définie, sans y inclure de données personnelles.
